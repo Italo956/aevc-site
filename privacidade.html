@@ -1,50 +1,157 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de Privacidade · AEVC Studio</title>
-<style>
-  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1e1a2b; }
-  h2 { margin-top: 32px; }
-  a { color: #2f6fd1; }
-  .sub { color: #5b5670; }
-</style>
-</head>
-<body>
-  <h1>Política de Privacidade do AEVC Studio</h1>
-  <p class="sub">Última atualização: 22 de novembro de 2026</p>
-
-  <p>O AEVC Studio é um programa de uso interno, instalado e executado nos computadores da nossa equipe. Ele é usado para produzir vídeos e, com autorização, enviá-los aos canais do YouTube que pertencem à equipe ou que ela administra.</p>
-
-  <h2>Quais dados o programa acessa</h2>
-  <p>Quando o dono de um canal conecta a sua Conta Google ao programa, o AEVC Studio pede somente estas permissões:</p>
-  <ul>
-    <li><strong>Enviar vídeos ao YouTube</strong> (youtube.upload): para publicar no canal os vídeos que a equipe revisou e aprovou.</li>
-    <li><strong>Ver informações do canal</strong> (youtube.readonly): para mostrar o nome e a foto do canal conectado e confirmar que o vídeo vai para o canal certo.</li>
-  </ul>
-  <p>O programa não lê e-mails, contatos, arquivos do Google Drive nem qualquer outro dado da Conta Google.</p>
-
-  <h2>Como os dados são usados e guardados</h2>
-  <ul>
-    <li>A autorização (token de acesso) fica guardada apenas no computador da equipe onde o canal foi conectado.</li>
-    <li>Os dados são usados exclusivamente para enviar os vídeos aprovados e exibir o nome do canal dentro do programa.</li>
-    <li>Não vendemos, não compartilhamos e não transferimos dados de usuários do Google a terceiros.</li>
-    <li>Não usamos os dados para publicidade nem para treinar modelos de inteligência artificial.</li>
-  </ul>
-
-  <h2>Uso limitado</h2>
-  <p>O uso e a transferência, para qualquer outro aplicativo, das informações recebidas das APIs do Google seguem a
-    <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>,
-    incluindo os requisitos de Uso Limitado. O programa também segue os
-    <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> e a
-    <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
-
-  <h2>Como remover o acesso</h2>
-  <p>O dono do canal pode desconectar o canal dentro do AEVC Studio a qualquer momento (o token é apagado do computador) ou remover o acesso direto na Conta Google, em
-    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
-
-  <h2>Contato</h2>
-  <p>Dúvidas sobre esta política: <a href="mailto:aevcstudio@gmail.com">aevcstudio@gmail.com</a></p>
-</body>
-</html>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>/*
+VOICE: formal, calmo, um documento legal bem diagramado
+IDEA: página de política impressa, como a de um app de verdade
+PICTURE: nenhuma ilustração; o próprio texto bem organizado, com sumário
+COLOUR and TYPE: preto no branco, um amarelo do AEVC só na marca; Inter
+LAYOUT: coluna única de leitura, sumário em linha, português e inglês
+*/
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121016);--ink:light-dark(#16131c,#ece8f2);--suave:light-dark(#5a5466,#b5afc2);--linha:light-dark(#e4e0ea,#2d2838);--marca:#FBC832}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 80px}
+.marca{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-bottom:28px}
+.marca i{width:30px;height:30px;border-radius:8px;background:var(--marca);display:grid;place-items:center;color:#16131c;font-style:normal;font-weight:800}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.08;margin:0 0 10px;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:21px;line-height:1.3;margin:34px 0 8px}
+h3{font-size:17px;margin:22px 0 4px}
+p,li{max-width:68ch}
+ul{padding-left:22px}li{margin:4px 0}
+.data{color:var(--suave);font-size:14px;margin:0 0 22px}
+.resumo{border:1px solid var(--linha);border-radius:14px;padding:16px 20px;margin:20px 0 8px}
+.resumo p{margin:6px 0}
+nav.idiomas{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 6px}
+nav.idiomas a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--linha);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+nav.idiomas a:focus-visible,a:focus-visible{outline:2px solid var(--marca);outline-offset:2px}
+section.lingua{border-top:1px solid var(--linha);margin-top:40px;padding-top:8px}
+a{color:inherit;text-underline-offset:3px}
+.contato{font-weight:600}
+footer{color:var(--suave);font-size:14px;margin-top:48px;border-top:1px solid var(--linha);padding-top:16px}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><main>
+<a class="marca" href="./" style="text-decoration:none"><i>A</i>AEVC Studio</a>
+<h1>Política de Privacidade</h1>
+<nav class="idiomas" aria-label="Idioma / Language"><a href="#portugues">Português</a><a href="#english">English</a></nav>
+<section class="lingua" id="portugues" lang="pt-BR">
+<p class="data">Última atualização: 30 de novembro de 2026</p>
+<div class="resumo"><p><b>Em resumo:</b> o AEVC Studio roda no computador de cada membro da equipe. Os dados das contas conectadas (como o nome de exibição e as chaves de acesso) ficam guardados só nesse computador. Não temos servidor que receba esses dados, não vendemos nada e não usamos dados para publicidade. Os vídeos vão direto do computador para a plataforma escolhida.</p></div>
+<h2>1. Quem somos</h2>
+<p>Esta política vale para o AEVC Studio ("o programa"), aplicativo para Windows usado pela equipe AEVC para criar vídeos curtos e publicá-los nas contas da própria equipe.</p>
+<h2>2. Dados que o programa acessa</h2>
+<h3>TikTok</h3>
+<ul>
+<li>Informações básicas do perfil autorizadas no login (escopo user.info.basic): identificador da conta (open_id), nome de exibição e foto de perfil.</li>
+<li>Chaves de acesso e de atualização fornecidas pelo TikTok depois do login.</li>
+<li>Informações do criador para a tela de publicação: apelido, opções de privacidade disponíveis e limites de duração.</li>
+<li>Andamento de cada envio e o identificador do vídeo publicado.</li>
+</ul>
+<h3>Instagram (Meta)</h3>
+<ul><li>Identificador e nome de usuário da conta profissional, foto de perfil, nome da Página do Facebook ligada a ela e as chaves de acesso fornecidas pela Meta.</li></ul>
+<h3>YouTube (Google)</h3>
+<ul><li>Quando o dono de um canal conecta a Conta Google, o programa pede só duas permissões: <b>enviar vídeos ao YouTube</b> (youtube.upload), para publicar os vídeos que a equipe aprovou, e <b>ver informações do canal</b> (youtube.readonly), para mostrar o nome, a foto e os números públicos do canal e confirmar que o vídeo vai para o canal certo.</li>
+<li>O programa não lê e-mails, contatos, arquivos do Google Drive nem qualquer outro dado da Conta Google.</li></ul>
+<h3>Conteúdo</h3>
+<ul><li>Os vídeos, títulos, legendas e capas que a própria equipe cria no programa e escolhe publicar.</li></ul>
+<h2>3. Para que usamos</h2>
+<ul>
+<li>Conectar a conta e mostrar qual conta está conectada (nome e foto).</li>
+<li>Enviar e publicar os vídeos que um membro da equipe aprovou e pediu para publicar, na hora ou no horário agendado.</li>
+<li>Mostrar o andamento do envio e o link do vídeo publicado.</li>
+</ul>
+<p>Não usamos esses dados para publicidade nem para treinar modelos de inteligência artificial, não criamos perfis de usuários e não vendemos nem alugamos dados.</p>
+<h3>Uso limitado (Google)</h3>
+<p>O uso e a transferência, para qualquer outro aplicativo, das informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. O programa também segue os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> e a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+<h2>4. Onde os dados ficam</h2>
+<ul>
+<li>Tudo fica no computador de quem usa o programa, num arquivo de configuração local, com acesso restrito ao usuário do Windows. Não existe servidor do AEVC Studio que receba ou guarde esses dados.</li>
+<li>Os vídeos são enviados direto do computador para o TikTok, o Instagram ou o YouTube, por conexão segura (HTTPS).</li>
+</ul>
+<h2>5. Com quem compartilhamos</h2>
+<ul>
+<li>Com a própria plataforma, quando você pede para publicar um vídeo nela.</li>
+<li>Com serviços de inteligência artificial e de transcrição configurados pela equipe, só o necessário para escrever roteiros, narrar e criar legendas (por exemplo, o tema do vídeo ou o áudio a transcrever). Esses serviços não recebem as chaves nem os dados das contas do TikTok, do Instagram ou do YouTube.</li>
+<li>Com autoridades, se a lei exigir.</li>
+</ul>
+<h2>6. Por quanto tempo guardamos e como apagar</h2>
+<ul>
+<li>As chaves e os dados da conta ficam guardados enquanto a conta estiver conectada.</li>
+<li>Ao clicar em "Desconectar" na tela do canal, os dados daquela conta são apagados do computador.</li>
+<li>Você também pode revogar o acesso a qualquer momento nas configurações de cada plataforma: na Conta Google em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, nas integrações de negócios do Facebook/Instagram e na lista de apps conectados nas configurações de segurança e permissões do TikTok.</li>
+<li>Desinstalar o programa e apagar a pasta de configuração dele remove todos os dados guardados no computador.</li>
+<li>Os vídeos publicados ficam na plataforma e são apagados por lá, com as ferramentas dela.</li>
+</ul>
+<h2>7. Segurança</h2>
+<p>As chaves de acesso ficam só no computador do usuário e não são exibidas na tela. As comunicações com as plataformas usam conexões seguras. Nenhum sistema é totalmente imune a falhas, mas tomamos cuidados razoáveis para proteger os dados.</p>
+<h2>8. Crianças</h2>
+<p>O programa é usado por membros adultos da equipe AEVC e não é destinado a menores de 18 anos. Não coletamos dados de crianças.</p>
+<h2>9. Seus direitos</h2>
+<p>Conforme a Lei Geral de Proteção de Dados (LGPD), você pode pedir para confirmar, acessar, corrigir ou apagar seus dados e revogar o consentimento. Como os dados ficam no seu próprio computador, quase tudo pode ser feito direto no programa; para qualquer pedido, fale conosco pelo contato abaixo.</p>
+<h2>10. Alterações</h2>
+<p>Esta política pode mudar. A data no topo mostra a última atualização.</p>
+<h2>11. Contato</h2>
+<p>Dúvidas sobre privacidade: fale com a equipe AEVC pelo e-mail <a class="contato" href="mailto:aevcstudio@gmail.com">aevcstudio@gmail.com</a>.</p></section>
+<section class="lingua" id="english" lang="en"><h1 style="font-size:32px;margin-top:28px">Privacy Policy</h1>
+<p class="data">Last updated: November 30, 2026</p>
+<div class="resumo"><p><b>In short:</b> AEVC Studio runs on each team member's computer. Data from connected accounts (such as the display name and access keys) is stored only on that computer. We have no server that receives this data, we do not sell anything and we do not use data for advertising. Videos go straight from the computer to the chosen platform.</p></div>
+<h2>1. Who we are</h2>
+<p>This policy applies to AEVC Studio ("the program"), a Windows application used by the AEVC team to create short videos and publish them to the team's own accounts.</p>
+<h2>2. Data the program accesses</h2>
+<h3>TikTok</h3>
+<ul>
+<li>Basic profile information authorized at login (user.info.basic scope): account identifier (open_id), display name and profile picture.</li>
+<li>Access and refresh tokens issued by TikTok after login.</li>
+<li>Creator information for the posting screen: nickname, available privacy options and length limits.</li>
+<li>The status of each upload and the identifier of the published video.</li>
+</ul>
+<h3>Instagram (Meta)</h3>
+<ul><li>The professional account's identifier and username, profile picture, the name of the linked Facebook Page, and the access tokens issued by Meta.</li></ul>
+<h3>YouTube (Google)</h3>
+<ul><li>When a channel owner connects a Google Account, the program requests only two permissions: <b>upload videos to YouTube</b> (youtube.upload), to publish the videos the team approved, and <b>view channel information</b> (youtube.readonly), to show the channel's name, picture and public statistics and confirm the video goes to the right channel.</li>
+<li>The program does not read e-mails, contacts, Google Drive files or any other Google Account data.</li></ul>
+<h3>Content</h3>
+<ul><li>The videos, titles, captions and covers the team itself creates in the program and chooses to publish.</li></ul>
+<h2>3. How we use it</h2>
+<ul>
+<li>To connect the account and show which account is connected (name and picture).</li>
+<li>To upload and publish the videos a team member approved and asked to publish, immediately or at the scheduled time.</li>
+<li>To show the upload status and the link to the published video.</li>
+</ul>
+<p>We do not use this data for advertising or to train artificial intelligence models, we do not build user profiles, and we do not sell or rent data.</p>
+<h3>Limited Use (Google)</h3>
+<p>AEVC Studio's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The program also follows the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>4. Where data is stored</h2>
+<ul>
+<li>Everything stays on the computer of the person using the program, in a local configuration file restricted to that Windows user. There is no AEVC Studio server that receives or stores this data.</li>
+<li>Videos are uploaded directly from the computer to TikTok, Instagram or YouTube over secure connections (HTTPS).</li>
+</ul>
+<h2>5. Who we share it with</h2>
+<ul>
+<li>With the platform itself, when you ask to publish a video there.</li>
+<li>With artificial intelligence and transcription services configured by the team, only what is needed to write scripts, narrate and create captions (for example, the video topic or the audio to transcribe). These services do not receive the keys or account data from TikTok, Instagram or YouTube.</li>
+<li>With authorities, when required by law.</li>
+</ul>
+<h2>6. Retention and deletion</h2>
+<ul>
+<li>Keys and account data are kept while the account is connected.</li>
+<li>Clicking "Disconnect" on the channel screen deletes that account's data from the computer.</li>
+<li>You can also revoke access at any time in each platform's settings: in your Google Account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, in Facebook/Instagram business integrations, and in the list of connected apps in TikTok's security and permissions settings.</li>
+<li>Uninstalling the program and deleting its configuration folder removes all data stored on the computer.</li>
+<li>Published videos stay on the platform and are deleted there, with its own tools.</li>
+</ul>
+<h2>7. Security</h2>
+<p>Access keys stay only on the user's computer and are not displayed on screen. Communication with the platforms uses secure connections. No system is completely immune to failures, but we take reasonable care to protect the data.</p>
+<h2>8. Children</h2>
+<p>The program is used by adult members of the AEVC team and is not intended for anyone under 18. We do not collect data from children.</p>
+<h2>9. Your rights</h2>
+<p>Under Brazil's General Data Protection Law (LGPD), you may ask to confirm, access, correct or delete your data and withdraw consent. Since the data is stored on your own computer, almost everything can be done directly in the program; for any request, contact us below.</p>
+<h2>10. Changes</h2>
+<p>This policy may change. The date at the top shows the latest update.</p>
+<h2>11. Contact</h2>
+<p>Privacy questions: contact the AEVC team by e-mail at <a class="contato" href="mailto:aevcstudio@gmail.com">aevcstudio@gmail.com</a>.</p></section>
+<footer><a href="./">AEVC Studio</a> · <a href="termos.html">Termos de Serviço / Terms</a> · <a href="privacidade.html">Privacidade / Privacy</a> · <a href="mailto:aevcstudio@gmail.com">aevcstudio@gmail.com</a></footer>
+</main></body></html>
