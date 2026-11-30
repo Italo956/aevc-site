@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Voltando para o AEVC Studio</title>
+<style>
+:root{color-scheme:light dark}
+body{margin:0;min-height:100vh;display:grid;place-items:center;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;background:light-dark(#fff,#121016);color:light-dark(#16131c,#ece8f2)}
+main{max-width:520px;padding:24px;text-align:center}
+.marca{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#FBC832;color:#16131c;font-weight:800;font-size:22px}
+h1{font-size:26px;margin:14px 0 6px}
+a.botao{display:inline-block;margin-top:14px;padding:12px 22px;border-radius:12px;background:#FBC832;color:#16131c;font-weight:700;text-decoration:none}
+.suave{opacity:.75;font-size:15px}
+</style></head><body><main>
+<div class="marca">A</div>
+<h1 id="titulo">Voltando para o AEVC Studio…</h1>
+<p id="texto" class="suave">O login do TikTok terminou. Este endereço só devolve a resposta para o AEVC aberto no seu computador.</p>
+<p><a class="botao" id="ir" href="#" hidden>Voltar para o AEVC</a></p>
+</main>
+<script>
+{
+  // a resposta do TikTok (code, state, scopes ou error) vai para o AEVC deste computador; a porta vem no começo do state ("8765.xxxx")
+  const q = new URLSearchParams(location.search);
+  const state = q.get("state") || "";
+  const m = /^(\d{2,5})\./.exec(state);
+  const porta = m ? Number(m[1]) : 8765;
+  const ok = porta >= 1024 && porta <= 65535 && (q.get("code") || q.get("error"));
+  const titulo = document.getElementById("titulo"), texto = document.getElementById("texto"), ir = document.getElementById("ir");
+  if (!ok) {
+    titulo.textContent = "AEVC Studio";
+    texto.textContent = "Esta página é usada só para devolver o login do TikTok ao programa AEVC Studio.";
+  } else {
+    const destino = `http://127.0.0.1:${porta}/redes/tiktok/retorno/?` + q.toString();
+    ir.href = destino; ir.hidden = false;
+    texto.textContent = "Se o AEVC não abrir sozinho em alguns segundos, clique no botão. O AEVC precisa estar aberto neste computador.";
+    location.replace(destino);
+  }
+}
+</script></body></html>
